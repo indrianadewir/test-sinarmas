@@ -1,0 +1,15 @@
+D:\tes\ConsoleApp\bin\Debug\net6.0\ConsoleApp.exe
+D:\tes\ConsoleApp\bin\Debug\net6.0\ConsoleApp.deps.json
+D:\tes\ConsoleApp\bin\Debug\net6.0\ConsoleApp.runtimeconfig.json
+D:\tes\ConsoleApp\bin\Debug\net6.0\ConsoleApp.dll
+D:\tes\ConsoleApp\bin\Debug\net6.0\ConsoleApp.pdb
+D:\tes\ConsoleApp\obj\Debug\net6.0\ConsoleApp.csproj.AssemblyReference.cache
+D:\tes\ConsoleApp\obj\Debug\net6.0\ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\tes\ConsoleApp\obj\Debug\net6.0\ConsoleApp.AssemblyInfoInputs.cache
+D:\tes\ConsoleApp\obj\Debug\net6.0\ConsoleApp.AssemblyInfo.cs
+D:\tes\ConsoleApp\obj\Debug\net6.0\ConsoleApp.csproj.CoreCompileInputs.cache
+D:\tes\ConsoleApp\obj\Debug\net6.0\ConsoleApp.dll
+D:\tes\ConsoleApp\obj\Debug\net6.0\refint\ConsoleApp.dll
+D:\tes\ConsoleApp\obj\Debug\net6.0\ConsoleApp.pdb
+D:\tes\ConsoleApp\obj\Debug\net6.0\ConsoleApp.genruntimeconfig.cache
+D:\tes\ConsoleApp\obj\Debug\net6.0\ref\ConsoleApp.dll
